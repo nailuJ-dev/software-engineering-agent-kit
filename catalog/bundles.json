@@ -1,0 +1,626 @@
+{
+  "_criticality": {
+    "C0": {
+      "agents": [],
+      "skills": []
+    },
+    "C1": {
+      "agents": [],
+      "skills": []
+    },
+    "C2": {
+      "agents": [
+        "threat-modeler",
+        "compliance-reviewer"
+      ],
+      "skills": [
+        "classifying-sensitive-data",
+        "modeling-software-threats",
+        "testing-backup-restoration",
+        "preparing-commercial-software"
+      ]
+    },
+    "C3": {
+      "agents": [
+        "threat-modeler",
+        "compliance-reviewer"
+      ],
+      "skills": [
+        "classifying-sensitive-data",
+        "modeling-software-threats",
+        "testing-backup-restoration",
+        "preparing-commercial-software",
+        "responding-to-security-incidents"
+      ]
+    }
+  },
+  "ai-application": {
+    "agents": [
+      "compliance-reviewer",
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for ai-application.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-access-control",
+      "designing-api-contracts",
+      "designing-data-models",
+      "designing-distributed-systems",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "api-service": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for api-service.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-access-control",
+      "designing-api-contracts",
+      "designing-data-models",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "testing-backup-restoration",
+      "writing-architecture-decisions"
+    ]
+  },
+  "b2b-saas": {
+    "agents": [
+      "compliance-reviewer",
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for b2b-saas.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-access-control",
+      "designing-api-contracts",
+      "designing-data-models",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "testing-backup-restoration",
+      "writing-architecture-decisions"
+    ]
+  },
+  "cli": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer"
+    ],
+    "description": "Profile-aware secure engineering bundle for cli.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-api-contracts",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "data-pipeline": {
+    "agents": [
+      "compliance-reviewer",
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for data-pipeline.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-data-models",
+      "designing-distributed-systems",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "testing-backup-restoration",
+      "writing-architecture-decisions"
+    ]
+  },
+  "desktop-app": {
+    "agents": [
+      "compliance-reviewer",
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for desktop-app.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-access-control",
+      "designing-api-contracts",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "edge-worker": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for edge-worker.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-api-contracts",
+      "designing-distributed-systems",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "embedded-rust": {
+    "agents": [
+      "embedded-rust-reviewer",
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for embedded-rust.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-embedded-rust",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "testing-backup-restoration",
+      "writing-architecture-decisions"
+    ]
+  },
+  "event-service": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for event-service.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-api-contracts",
+      "designing-data-models",
+      "designing-distributed-systems",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "testing-backup-restoration",
+      "writing-architecture-decisions"
+    ]
+  },
+  "generic": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer"
+    ],
+    "description": "Profile-aware secure engineering bundle for generic.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "library-sdk": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer"
+    ],
+    "description": "Profile-aware secure engineering bundle for library-sdk.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-api-contracts",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "mobile-app": {
+    "agents": [
+      "compliance-reviewer",
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for mobile-app.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-access-control",
+      "designing-api-contracts",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "realtime-service": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for realtime-service.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-access-control",
+      "designing-api-contracts",
+      "designing-distributed-systems",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "static-web": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer"
+    ],
+    "description": "Profile-aware secure engineering bundle for static-web.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-sensitive-data",
+      "classifying-software-criticality",
+      "designing-api-contracts",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "preparing-commercial-software",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "writing-architecture-decisions"
+    ]
+  },
+  "worker": {
+    "agents": [
+      "implementation-worker",
+      "product-analyst",
+      "release-manager",
+      "reliability-reviewer",
+      "repository-explorer",
+      "security-reviewer",
+      "system-architect",
+      "test-engineer",
+      "threat-modeler"
+    ],
+    "description": "Profile-aware secure engineering bundle for worker.",
+    "orchestrations": [
+      "architecture-review",
+      "feature-delivery",
+      "incident-response",
+      "parallel-review",
+      "secure-release"
+    ],
+    "skills": [
+      "auditing-codebase-baselines",
+      "building-secure-ci-cd",
+      "choosing-software-architecture",
+      "classifying-software-criticality",
+      "designing-data-models",
+      "designing-distributed-systems",
+      "designing-observability",
+      "framing-software-projects",
+      "implementing-with-tdd",
+      "modeling-software-threats",
+      "preparing-secure-releases",
+      "reviewing-code-changes",
+      "reviewing-security-changes",
+      "securing-software-supply-chains",
+      "testing-backup-restoration",
+      "writing-architecture-decisions"
+    ]
+  }
+}

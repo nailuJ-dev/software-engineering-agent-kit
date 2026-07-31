@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/nailuJ-dev/software-engineering-agent-kit/discussions
+    about: Use Discussions for adoption questions and general help
+  - name: Security vulnerability
+    url: https://github.com/nailuJ-dev/software-engineering-agent-kit/security/advisories/new
+    about: Report vulnerabilities privately

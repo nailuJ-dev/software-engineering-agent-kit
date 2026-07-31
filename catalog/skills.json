@@ -1,0 +1,326 @@
+{
+  "auditing-codebase-baselines": {
+    "description": "Use when entering an unfamiliar repository, planning a change, or needing a verified build, test, and architecture baseline.",
+    "exclusions": [
+      "single known file rewrite"
+    ],
+    "path": ".agents/skills/auditing-codebase-baselines/SKILL.md",
+    "title": "Auditing Codebase Baselines",
+    "triggers": [
+      "unfamiliar repository",
+      "repository audit",
+      "baseline",
+      "understand codebase"
+    ]
+  },
+  "building-embedded-rust": {
+    "description": "Use when designing, implementing, reviewing, or validating Rust firmware for bare-metal, Embassy, RTOS, or embedded Linux targets.",
+    "exclusions": [
+      "ordinary Rust server application"
+    ],
+    "path": ".agents/skills/building-embedded-rust/SKILL.md",
+    "title": "Building Embedded Rust",
+    "triggers": [
+      "embedded Rust",
+      "no_std",
+      "Embassy",
+      "firmware",
+      "embedded Linux"
+    ]
+  },
+  "building-secure-ci-cd": {
+    "description": "Use when creating or revising continuous integration, delivery, deployment, policy gates, or release automation.",
+    "exclusions": [
+      "manual local-only script"
+    ],
+    "path": ".agents/skills/building-secure-ci-cd/SKILL.md",
+    "title": "Building Secure CI/CD",
+    "triggers": [
+      "CI/CD",
+      "pipeline",
+      "GitHub Actions",
+      "deployment workflow",
+      "policy gate"
+    ]
+  },
+  "choosing-software-architecture": {
+    "description": "Use when a new system or major change requires comparing architecture styles, deployment boundaries, or build-versus-buy choices.",
+    "exclusions": [
+      "minor local refactor"
+    ],
+    "path": ".agents/skills/choosing-software-architecture/SKILL.md",
+    "title": "Choosing Software Architecture",
+    "triggers": [
+      "architecture options",
+      "monolith",
+      "microservices",
+      "build vs buy",
+      "system architecture"
+    ]
+  },
+  "classifying-sensitive-data": {
+    "description": "Use when software collects, derives, stores, logs, transmits, exports, or deletes personal, confidential, regulated, or secret data.",
+    "exclusions": [
+      "public static content only"
+    ],
+    "path": ".agents/skills/classifying-sensitive-data/SKILL.md",
+    "title": "Classifying Sensitive Data",
+    "triggers": [
+      "personal data",
+      "sensitive data",
+      "data classification",
+      "retention",
+      "privacy"
+    ]
+  },
+  "classifying-software-criticality": {
+    "description": "Use when selecting security, reliability, review, and release controls proportionate to software impact.",
+    "exclusions": [
+      "CVSS scoring only"
+    ],
+    "path": ".agents/skills/classifying-software-criticality/SKILL.md",
+    "title": "Classifying Software Criticality",
+    "triggers": [
+      "criticality",
+      "C0",
+      "C1",
+      "C2",
+      "C3",
+      "risk tier"
+    ]
+  },
+  "designing-access-control": {
+    "description": "Use when defining who may perform actions on resources across users, tenants, roles, relationships, services, or administration paths.",
+    "exclusions": [
+      "authentication UI styling"
+    ],
+    "path": ".agents/skills/designing-access-control/SKILL.md",
+    "title": "Designing Access Control",
+    "triggers": [
+      "authorization",
+      "RBAC",
+      "ABAC",
+      "tenant isolation",
+      "permissions"
+    ]
+  },
+  "designing-api-contracts": {
+    "description": "Use when creating or changing HTTP, RPC, GraphQL, event, webhook, or machine-to-machine interfaces.",
+    "exclusions": [
+      "private in-process function"
+    ],
+    "path": ".agents/skills/designing-api-contracts/SKILL.md",
+    "title": "Designing API Contracts",
+    "triggers": [
+      "API contract",
+      "OpenAPI",
+      "webhook",
+      "RPC",
+      "event schema"
+    ]
+  },
+  "designing-data-models": {
+    "description": "Use when defining entities, invariants, storage technology, indexes, migrations, retention, or multi-tenant data boundaries.",
+    "exclusions": [
+      "display-only view model"
+    ],
+    "path": ".agents/skills/designing-data-models/SKILL.md",
+    "title": "Designing Data Models",
+    "triggers": [
+      "data model",
+      "database schema",
+      "migration",
+      "index",
+      "tenant data"
+    ]
+  },
+  "designing-distributed-systems": {
+    "description": "Use when a design includes remote calls, queues, streams, replication, partitions, multi-region behavior, or independently deployed services.",
+    "exclusions": [
+      "single-process local call"
+    ],
+    "path": ".agents/skills/designing-distributed-systems/SKILL.md",
+    "title": "Designing Distributed Systems",
+    "triggers": [
+      "distributed system",
+      "queue",
+      "stream",
+      "multi-region",
+      "event-driven"
+    ]
+  },
+  "designing-observability": {
+    "description": "Use when defining logs, metrics, traces, SLI/SLOs, alerts, dashboards, audit events, or operational diagnostics.",
+    "exclusions": [
+      "marketing analytics only"
+    ],
+    "path": ".agents/skills/designing-observability/SKILL.md",
+    "title": "Designing Observability",
+    "triggers": [
+      "observability",
+      "SLO",
+      "metrics",
+      "traces",
+      "alerts"
+    ]
+  },
+  "framing-software-projects": {
+    "description": "Use when an idea, feature request, or product initiative must become an engineering-ready problem statement and acceptance contract.",
+    "exclusions": [
+      "implementation already scoped"
+    ],
+    "path": ".agents/skills/framing-software-projects/SKILL.md",
+    "title": "Framing Software Projects",
+    "triggers": [
+      "project brief",
+      "feature request",
+      "acceptance criteria",
+      "product requirements"
+    ]
+  },
+  "implementing-with-tdd": {
+    "description": "Use when implementing a feature, bug fix, refactor, or behavior change before writing production code.",
+    "exclusions": [
+      "throwaway exploration explicitly approved"
+    ],
+    "path": ".agents/skills/implementing-with-tdd/SKILL.md",
+    "title": "Implementing with TDD",
+    "triggers": [
+      "implement feature",
+      "fix bug",
+      "TDD",
+      "behavior change"
+    ]
+  },
+  "modeling-software-threats": {
+    "description": "Use when a new system, trust boundary, identity flow, payment flow, sensitive-data flow, or critical integration needs security analysis.",
+    "exclusions": [
+      "generic vulnerability scan request"
+    ],
+    "path": ".agents/skills/modeling-software-threats/SKILL.md",
+    "title": "Modeling Software Threats",
+    "triggers": [
+      "threat model",
+      "STRIDE",
+      "abuse case",
+      "trust boundary",
+      "security design"
+    ]
+  },
+  "preparing-commercial-software": {
+    "description": "Use when software must be customer-deliverable, sellable, supportable, auditable, or ready for procurement and security questionnaires.",
+    "exclusions": [
+      "internal throwaway prototype"
+    ],
+    "path": ".agents/skills/preparing-commercial-software/SKILL.md",
+    "title": "Preparing Commercial Software",
+    "triggers": [
+      "commercial software",
+      "customer delivery",
+      "security questionnaire",
+      "SLA",
+      "product launch"
+    ]
+  },
+  "preparing-secure-releases": {
+    "description": "Use when deciding whether a software version is ready for staging, production, customer delivery, or public distribution.",
+    "exclusions": [
+      "early development snapshot"
+    ],
+    "path": ".agents/skills/preparing-secure-releases/SKILL.md",
+    "title": "Preparing Secure Releases",
+    "triggers": [
+      "release readiness",
+      "go no-go",
+      "production release",
+      "ship software"
+    ]
+  },
+  "responding-to-security-incidents": {
+    "description": "Use when a suspected or confirmed compromise, secret leak, unauthorized access, malicious dependency, or security control failure requires coordinated response.",
+    "exclusions": [
+      "hypothetical tabletop design only"
+    ],
+    "path": ".agents/skills/responding-to-security-incidents/SKILL.md",
+    "title": "Responding to Security Incidents",
+    "triggers": [
+      "security incident",
+      "secret leak",
+      "compromise",
+      "breach",
+      "malicious dependency"
+    ]
+  },
+  "reviewing-code-changes": {
+    "description": "Use when reviewing a pull request, patch, commit, or local diff for correctness, maintainability, compatibility, and operability.",
+    "exclusions": [
+      "security-only scan"
+    ],
+    "path": ".agents/skills/reviewing-code-changes/SKILL.md",
+    "title": "Reviewing Code Changes",
+    "triggers": [
+      "code review",
+      "review PR",
+      "review diff",
+      "pull request review"
+    ]
+  },
+  "reviewing-security-changes": {
+    "description": "Use when reviewing code, configuration, infrastructure, dependencies, or CI changes for security regressions.",
+    "exclusions": [
+      "authorized exploit development"
+    ],
+    "path": ".agents/skills/reviewing-security-changes/SKILL.md",
+    "title": "Reviewing Security Changes",
+    "triggers": [
+      "security review",
+      "security diff",
+      "vulnerability review",
+      "secure code review"
+    ]
+  },
+  "securing-software-supply-chains": {
+    "description": "Use when adding dependencies, changing builds, publishing artifacts, configuring CI runners, or preparing SBOM, signing, provenance, and update processes.",
+    "exclusions": [
+      "runtime authorization design"
+    ],
+    "path": ".agents/skills/securing-software-supply-chains/SKILL.md",
+    "title": "Securing Software Supply Chains",
+    "triggers": [
+      "supply chain",
+      "SBOM",
+      "dependency",
+      "artifact signing",
+      "provenance"
+    ]
+  },
+  "testing-backup-restoration": {
+    "description": "Use when validating backup coverage, restoration procedures, disaster recovery, RPO, RTO, or recovery evidence.",
+    "exclusions": [
+      "file copy with no recovery objective"
+    ],
+    "path": ".agents/skills/testing-backup-restoration/SKILL.md",
+    "title": "Testing Backup Restoration",
+    "triggers": [
+      "backup restore",
+      "disaster recovery",
+      "RPO",
+      "RTO",
+      "restoration test"
+    ]
+  },
+  "writing-architecture-decisions": {
+    "description": "Use when a consequential technical choice needs a durable, reviewable Architecture Decision Record.",
+    "exclusions": [
+      "routine implementation detail"
+    ],
+    "path": ".agents/skills/writing-architecture-decisions/SKILL.md",
+    "title": "Writing Architecture Decisions",
+    "triggers": [
+      "ADR",
+      "architecture decision",
+      "technical decision",
+      "record decision"
+    ]
+  }
+}

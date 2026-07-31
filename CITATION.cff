@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this kit in published work, cite the repository release."
+title: "Secure Engineering Agent Kit for Codex"
+version: 1.0.0
+date-released: 2026-07-30
+license: Apache-2.0
+type: software
+authors:
+  - family-names: "Buzaré"
+    given-names: "Julian"
+repository-code: "https://github.com/nailuJ-dev/software-engineering-agent-kit"
+url: "https://github.com/nailuJ-dev/software-engineering-agent-kit"
+abstract: "A collection of narrow Codex agents, reusable engineering skills, orchestration playbooks, installation tooling, and evaluation fixtures for secure software delivery."
+keywords:
+  - codex
+  - software engineering
+  - application security
+  - devsecops
+  - agent skills

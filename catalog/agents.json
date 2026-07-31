@@ -1,0 +1,57 @@
+{
+  "compliance-reviewer": {
+    "description": "Checks commercial delivery evidence, privacy, accessibility, licensing, support, and lifecycle commitments.",
+    "path": ".codex/agents/compliance-reviewer.toml",
+    "sandbox_mode": "read-only"
+  },
+  "embedded-rust-reviewer": {
+    "description": "Reviews Rust firmware and embedded Linux work for memory, timing, concurrency, and update safety.",
+    "path": ".codex/agents/embedded-rust-reviewer.toml",
+    "sandbox_mode": "read-only"
+  },
+  "implementation-worker": {
+    "description": "Implements one bounded task with tests, minimal diffs, and recorded verification evidence.",
+    "path": ".codex/agents/implementation-worker.toml",
+    "sandbox_mode": "workspace-write"
+  },
+  "product-analyst": {
+    "description": "Turns product requests into observable requirements, non-goals, risks, and acceptance criteria.",
+    "path": ".codex/agents/product-analyst.toml",
+    "sandbox_mode": "read-only"
+  },
+  "release-manager": {
+    "description": "Makes evidence-based release readiness decisions without changing code or deploying.",
+    "path": ".codex/agents/release-manager.toml",
+    "sandbox_mode": "read-only"
+  },
+  "reliability-reviewer": {
+    "description": "Reviews systems for resilience, observability, capacity, recovery, and safe degradation.",
+    "path": ".codex/agents/reliability-reviewer.toml",
+    "sandbox_mode": "read-only"
+  },
+  "repository-explorer": {
+    "description": "Maps unfamiliar repositories, traces execution paths, and establishes a read-only baseline before changes.",
+    "path": ".codex/agents/repository-explorer.toml",
+    "sandbox_mode": "read-only"
+  },
+  "security-reviewer": {
+    "description": "Reviews code and configuration changes for exploitable security regressions and supply-chain risk.",
+    "path": ".codex/agents/security-reviewer.toml",
+    "sandbox_mode": "read-only"
+  },
+  "system-architect": {
+    "description": "Compares architecture options and produces proportionate system designs and ADRs.",
+    "path": ".codex/agents/system-architect.toml",
+    "sandbox_mode": "read-only"
+  },
+  "test-engineer": {
+    "description": "Designs and evaluates tests across unit, integration, contract, resilience, and performance boundaries.",
+    "path": ".codex/agents/test-engineer.toml",
+    "sandbox_mode": "read-only"
+  },
+  "threat-modeler": {
+    "description": "Analyzes assets, trust boundaries, abuse cases, and security requirements for software changes.",
+    "path": ".codex/agents/threat-modeler.toml",
+    "sandbox_mode": "read-only"
+  }
+}

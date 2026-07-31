@@ -1,0 +1,3 @@
+# Incident Response Orchestration
+
+Use `responding-to-security-incidents`. Establish an incident commander and scribe before parallel investigation. `repository-explorer` maps affected code and releases, `security-reviewer` traces compromise paths, `reliability-reviewer` evaluates containment and recovery impact, and `compliance-reviewer` identifies notification questions for qualified owners. Preserve evidence, revoke exposed credentials before cosmetic cleanup, recover from a known-good state, and track post-mortem actions. Only authorized humans approve external communications and destructive containment.

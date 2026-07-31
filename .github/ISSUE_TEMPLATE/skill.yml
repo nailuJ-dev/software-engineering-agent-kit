@@ -1,0 +1,15 @@
+name: Agent or skill proposal
+description: Propose a reusable agent, skill, or bundle
+body:
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Concrete triggering situations
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Baseline failure and evaluation scenarios
+    validations:
+      required: true

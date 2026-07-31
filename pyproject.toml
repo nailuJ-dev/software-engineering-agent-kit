@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "software-engineering-agent-kit"
+version = "1.0.0"
+description = "Open-source secure software engineering agents and skills for Codex-compatible runtimes."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Julian Buzaré" }]
+keywords = ["codex", "agents", "skills", "devsecops", "security", "software-engineering"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/nailuJ-dev/software-engineering-agent-kit"
+Repository = "https://github.com/nailuJ-dev/software-engineering-agent-kit"
+Issues = "https://github.com/nailuJ-dev/software-engineering-agent-kit/issues"
+Changelog = "https://github.com/nailuJ-dev/software-engineering-agent-kit/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/nailuJ-dev/software-engineering-agent-kit/tree/main/docs"
+
+[project.scripts]
+secure-kit = "secure_kit.cli:main"
+
+[tool.setuptools]
+packages = ["secure_kit"]
